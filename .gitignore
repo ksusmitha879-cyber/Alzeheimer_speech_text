@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Downloaded model cache
+.cache/
+huggingface_cache/
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+
+# Generated outputs
+outputs/checkpoints/
+outputs/results/
+outputs/plots/
+outputs/explanations/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
