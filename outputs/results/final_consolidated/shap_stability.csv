@@ -1,0 +1,4 @@
+model,feature_count,spearman_rank_correlation,top5_overlap_count,top5_jaccard,top10_overlap_count,top10_jaccard
+acoustic,14,0.622,2,0.25,9,0.8182
+linguistic,14,0.9692,4,0.6667,10,1.0
+combined,27,0.8987,4,0.6667,9,0.8182
