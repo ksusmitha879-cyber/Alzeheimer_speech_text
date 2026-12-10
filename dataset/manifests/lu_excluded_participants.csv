@@ -1,0 +1,13 @@
+participant_id,source_diagnosis,reason
+F32,Conrol,Not an exact confirmed binary diagnosis
+F02,MCI,Not an exact confirmed binary diagnosis
+F03,MCI,Not an exact confirmed binary diagnosis
+F09,Dementia,Not an exact confirmed binary diagnosis
+F14,Pick's,Not an exact confirmed binary diagnosis
+F15,Vascular,Not an exact confirmed binary diagnosis
+F16,Aphasia,Not an exact confirmed binary diagnosis
+F17,Dementia,Not an exact confirmed binary diagnosis
+F19,Dementia,Not an exact confirmed binary diagnosis
+F21,Dementia,Not an exact confirmed binary diagnosis
+F23,Dementia,Not an exact confirmed binary diagnosis
+F25,Dementia,Not an exact confirmed binary diagnosis
