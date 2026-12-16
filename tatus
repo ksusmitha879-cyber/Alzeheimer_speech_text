@@ -1,0 +1,72 @@
+[33mcommit 4b83e7232d1b028b92071ac4a62476a7bb3486d3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: ksusmitha879-cyber <ksusmitha879@gmail.com>
+Date:   Thu Dec 10 23:04:16 2026 +0530
+
+    Add Streamlit research results dashboard
+
+ web_app/app.py | 498 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 498 insertions(+)
+
+[33mcommit e2dfac3677d6c7dcddd1dc6fb25efc87a6039918[m
+Author: ksusmitha879-cyber <ksusmitha879@gmail.com>
+Date:   Thu Dec 10 23:03:46 2026 +0530
+
+    Add external dataset evaluation and ASR robustness experiments
+
+ evaluaton/transcript_robustness.py                 | 132 [32m+++++[m
+ experiments/lu_external/evaluate_lu_audio_only.py  | 252 [32m++++++++++[m
+ experiments/lu_external/evaluate_lu_multimodal.py  | 502 [32m+++++++++++++++++++[m
+ experiments/lu_external/evaluate_lu_text_only.py   | 268 [32m+++++++++++[m
+ experiments/vas_external/compare_vas_models.py     | 109 [32m+++++[m
+ .../vas_external/evaluate_vas_audio_only.py        | 249 [32m++++++++++[m
+ .../vas_external/evaluate_vas_multimodal.py        | 536 [32m+++++++++++++++++++++[m
+ experiments/vas_external/evaluate_vas_text_only.py | 252 [32m++++++++++[m
+ preprocessing/audit_vas_timestamps.py              |  88 [32m++++[m
+ preprocessing/check_asr_quality.py                 |  50 [32m++[m
+ preprocessing/combine_vas_features.py              |  91 [32m++++[m
+ preprocessing/compare_asr_wer.py                   | 117 [32m+++++[m
+ preprocessing/extract_lu_participant_audio.py      | 187 [32m+++++++[m
+ preprocessing/extract_participant_audio.py         | 139 [32m++++++[m
+ preprocessing/inspect_lu_headers.py                |  48 [32m++[m
+ preprocessing/inspect_problem_asr.py               |  44 [32m++[m
+ preprocessing/normalize_problem_audio.py           |  66 [32m+++[m
+ preprocessing/review_lu_diagnosis.py               |  52 [32m++[m
+ preprocessing/validate_features.py                 |  32 [32m++[m
+ preprocessing/whisper_normalized_test.py           |  75 [32m+++[m
+ preprocessing/whisper_small_test.py                |  74 [32m+++[m
+ training/test_multimodal.py                        |  32 [32m++[m
+ 22 files changed, 3395 insertions(+)
+
+[33mcommit 116462dcbab1f2348e0fa9a1678daa9480d3b04d[m
+Author: ksusmitha879-cyber <ksusmitha879@gmail.com>
+Date:   Thu Dec 10 23:03:18 2026 +0530
+
+    Update dataset manifests and participant splits
+
+ create_adress_manifest.py                      |  88 [32m++++++++++++++[m
+ dataset/manifests/adress_manifest.csv          | 157 [32m+++++++++++++++++++++++++[m
+ dataset/manifests/adress_test.csv              |  49 [32m++++++++[m
+ dataset/manifests/adress_train.csv             |  87 [32m++++++++++++++[m
+ dataset/manifests/adress_validation.csv        |  23 [32m++++[m
+ dataset/manifests/lu_excluded_participants.csv |  13 [32m++[m
+ dataset/manifests/lu_manifest.csv              |  43 [32m+++++++[m
+ dataset/manifests/vas_manifest.csv             | 101 [32m++++++++++++++++[m
+ experiments/adress_binary/config.py            |  58 [32m+++++++++[m
+ experiments/inspect_adress_manifests.py        |  39 [32m++++++[m
+ inspect_adress_data.py                         |  75 [32m++++++++++++[m
+ inspect_adress_excel.py                        |  34 [32m++++++[m
+ split_adress_dataset.py                        |  50 [32m++++++++[m
+ 13 files changed, 817 insertions(+)
+
+[33mcommit b530a566358c4910d5150a7ccc9500691f3537b1[m
+Author: ksusmitha879-cyber <ksusmitha879@gmail.com>
+Date:   Wed Dec 9 22:42:37 2026 +0530
+
+    Add VAS external evaluation experiments
+
+ training/extract_lu_asr_embeddings.py   | 164 [32m+++++++++++++++[m
+ training/loss_functions.py              |  11 [32m+[m
+ training/train_cached_multimodal_asr.py | 188 [32m+++++++++++++++++[m
+ training/train_cached_text_asr.py       | 185 [32m+++++++++++++++++[m
+ training/train_utils.py                 | 344 [32m++++++++++++++++++++++++++++++++[m
+ 5 files changed, 892 insertions(+)
