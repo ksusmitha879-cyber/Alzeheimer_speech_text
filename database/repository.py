@@ -1,4 +1,5 @@
 
+
 from database.database import get_connection
 
 
@@ -31,6 +32,36 @@ class DatabaseRepository:
             )
 
             result = cursor.fetchone()
+
+            return result["participant_id"]
+
+        finally:
+            connection.close()
+
+    def get_participant_id(self, participant_code):
+        """
+        Find an existing participant without creating a new record.
+        Returns participant_id or None.
+        """
+
+        connection = get_connection()
+
+        try:
+            cursor = connection.cursor()
+
+            cursor.execute(
+                """
+                SELECT participant_id
+                FROM Participant
+                WHERE participant_code = ?
+                """,
+                (participant_code,)
+            )
+
+            result = cursor.fetchone()
+
+            if result is None:
+                return None
 
             return result["participant_id"]
 
